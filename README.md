@@ -11,9 +11,9 @@ The objective was to design and implement a simulated company infrastructure wit
 **Operating System:** Ubuntu 24.04 LTS  
 **Database:** MySQL 8.0
 
-## Architecture
+## Architecture Diagram
 
-*Architecture diagram will be added here.*
+<img src="./Azure%20Project%20Architecture.png" alt="Azure Project Architecture" width="900">
 
 ## Technologies Used
 
